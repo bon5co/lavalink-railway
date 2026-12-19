@@ -4,10 +4,10 @@
 
 **Deploy on Railway:** [Lavalink template](https://railway.com/deploy/lavalink-or-just-updated-discord-music-n?referralCode=Z1xivh&utm_medium=integration&utm_source=template&utm_campaign=generic)
 
-Wrapper image for running [Lavalink](https://lavalink.dev) 4.2.2 as a standalone
+Wrapper image for running [Lavalink](https://lavalink.dev) 4.3.0 as a standalone
 Discord audio node on Railway.
 
-Image: `ghcr.io/bon5co/lavalink-railway:4.2.2`
+Image: `ghcr.io/bon5co/lavalink-railway:4.3.0`
 
 ## What this adds to the upstream image
 
