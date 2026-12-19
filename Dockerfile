@@ -1,4 +1,4 @@
-FROM ghcr.io/lavalink-devs/lavalink:4.2.2-alpine
+FROM ghcr.io/lavalink-devs/lavalink:4.3.0-alpine
 
 USER root
 
